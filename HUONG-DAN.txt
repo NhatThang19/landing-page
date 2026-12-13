@@ -1,0 +1,50 @@
+HƯỚNG DẪN LANDING PAGE NGẢI XANH KHA SƠN
+========================================
+
+1. CÀI ĐẶT THÔNG TIN (bắt buộc)
+   Mở file script.js, sửa phần CONFIG ở đầu file:
+     ownerEmail  : email chủ cửa hàng nhận đơn
+     zaloPhone   : số điện thoại Zalo, VD "0912345678"
+     facebookUrl : link Facebook cá nhân của chủ cửa hàng
+     phone       : số cho mục "Gọi điện" trong nút liên hệ nổi góc phải (để trống sẽ dùng số Zalo)
+     school, hours, contest, teamIntro, teacherLine: thông tin ở phần Đội ngũ và chân trang
+
+   NỘI DUNG MINH HOẠ cần thay trước khi dự thi (đều ở đầu script.js):
+     TEAM    : tên và vai trò các thành viên
+     REVIEWS : cảm nhận khách hàng
+     demoContent: đang là true nên trang hiện nhãn "Nội dung minh hoạ, đang cập nhật".
+                  Thay xong TEAM và REVIEWS thì đổi thành false.
+     school, teacherLine, hours, contest
+
+   Giá, mô tả, ảnh sản phẩm: sửa trong danh sách PRODUCTS ngay bên dưới.
+
+2. KÍCH HOẠT EMAIL NHẬN ĐƠN (làm 1 lần)
+   Trang dùng dịch vụ miễn phí FormSubmit (formsubmit.co), không cần máy chủ.
+   - Đưa trang lên mạng (bước 4), rồi tự đặt thử 1 đơn.
+   - FormSubmit gửi 1 email "Activate Form" tới ownerEmail. Bấm nút kích hoạt trong email đó.
+   - Từ đơn sau, mỗi đơn khách đặt sẽ về email dạng bảng: họ tên, SĐT, địa chỉ, sản phẩm, tổng tiền, ghi chú.
+   - Nếu không thấy email, kiểm tra mục Spam / Quảng cáo.
+
+3. THAY ẢNH
+   Ảnh nằm trong thư mục img/. Ngải Thanh và Ngải An đang dùng ảnh minh hoạ
+   (ngai-thanh-minh-hoa.svg, ngai-an-minh-hoa.svg). Khi có ảnh thật, chép ảnh vào img/
+   rồi sửa đường dẫn "img" của sản phẩm đó trong script.js.
+   Nên dùng ảnh ngang, tỉ lệ 4:3, rộng khoảng 1200px.
+   Trang đang dùng ảnh .webp (nhẹ hơn .jpg khoảng 2 lần). Ảnh .jpg gốc vẫn để trong img/.
+   Có thể tự đổi ảnh sang .webp miễn phí tại https://squoosh.app (chất lượng khoảng 75).
+   Ảnh nào là file .svg sẽ tự hiện nhãn "Ảnh minh hoạ"; thay bằng .jpg/.webp là nhãn tự mất.
+
+4. ĐƯA LÊN MẠNG (miễn phí, chọn 1 cách)
+   a) Netlify Drop: vào https://app.netlify.com/drop, kéo cả thư mục landing-page vào. Có link ngay.
+   b) GitHub Pages: tạo repository, tải các file lên, vào Settings > Pages > chọn nhánh main.
+   Chỉ mở file index.html trên máy thì vẫn xem được trang, nhưng gửi đơn cần trang chạy trên mạng.
+   Sau khi có link, mở index.html, sửa dòng og:image thành đường dẫn đầy đủ
+   (VD https://ten-trang.netlify.app/img/ngai-thu.jpg) để ảnh hiện khi chia sẻ lên Zalo, Facebook.
+
+Cấu trúc:
+  index.html   nội dung trang
+  style.css    màu sắc, bố cục
+  script.js    cấu hình, sản phẩm, form đặt hàng
+  img/         ảnh và logo
+  vendor/      icon Lucide (bản rút gọn, giấy phép ISC)
+  fonts/       font Be Vietnam Pro và Lora lưu sẵn (giấy phép SIL OFL), không cần mạng vẫn đủ dấu tiếng Việt

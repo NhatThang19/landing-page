@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ngải xanh Kha Sơn – Từ vườn nhà đến sản phẩm xanh</title>
+  <meta name="description" content="5 sản phẩm từ ngải cứu vườn nhà Kha Sơn, Phú Bình, Thái Nguyên, do học sinh THCS tự trồng và làm ra: bánh dày, bánh quy, nước súc miệng, gối và túi ngâm chân thảo dược.">
+  <link rel="icon" href="img/ngai-xanh-bieu-tuong.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ngải xanh Kha Sơn – Từ vườn nhà đến sản phẩm xanh">
+  <meta property="og:description" content="5 sản phẩm từ ngải cứu vườn nhà, do học sinh tự làm.">
+  <!-- Sau khi đưa trang lên mạng: thay bằng đường dẫn đầy đủ, VD https://ngaixanh.netlify.app/img/ngai-thu.jpg (xem HUONG-DAN.txt) -->
+  <meta property="og:image" content="img/ngai-thu.jpg">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="Ngải xanh Kha Sơn - về đầu trang">
+      <img src="img/ngai-xanh-bieu-tuong.svg" alt="" width="52" height="52">
+      <span class="brand-text"><span class="brand-name">Ngải xanh</span><span class="brand-sub">KHA SƠN</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Mở menu" aria-expanded="false" aria-controls="main-nav"><i data-icon="menu" class="i-open"></i><i data-icon="x" class="i-close"></i></button>
+    <nav class="nav" id="main-nav" aria-label="Điều hướng chính">
+      <a href="#san-pham" data-spy="san-pham">Sản phẩm</a>
+      <a href="#cau-chuyen" data-spy="cau-chuyen">Câu chuyện</a>
+      <a href="#quy-trinh" data-spy="quy-trinh">Quy trình</a>
+      <a href="#hoi-dap" data-spy="hoi-dap">Hỏi đáp</a>
+      <a href="#dat-hang" class="btn btn-small" data-spy="dat-hang"><i data-icon="shopping-bag"></i> Đặt hàng</a>
+    </nav>
+  </div>
+  <div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+</header>
+
+<main>
+
+  <!-- SLIDER ĐẦU TRANG -->
+  <section id="top" class="hero" aria-roledescription="carousel" aria-label="Giới thiệu nổi bật">
+    <div class="slider" id="hero-slider">
+      <div class="slides">
+        <article class="slide is-active" aria-roledescription="slide" aria-label="1 / 4">
+          <div class="container slide-inner">
+            <div class="slide-text">
+              <p class="eyebrow"><i data-icon="map-pin"></i> Kha Sơn · Phú Bình · Thái Nguyên</p>
+              <h1>Từ vườn nhà<br>đến sản phẩm xanh</h1>
+              <p class="lead">Cây ngải cứu sau vườn được chúng em tự trồng, tự hái và làm thành <strong>5 sản phẩm</strong> để ăn, chăm sóc và thư giãn mỗi ngày.</p>
+              <div class="hero-actions">
+                <a href="#san-pham" class="btn"><i data-icon="leaf"></i> Xem sản phẩm</a>
+                <a href="#cau-chuyen" class="btn btn-ghost">Câu chuyện <i data-icon="arrow-right"></i></a>
+              </div>
+              <ul class="hero-points">
+                <li><i data-icon="check"></i> Làm theo đơn</li>
+                <li><i data-icon="check"></i> Giao trong Kha Sơn</li>
+                <li><i data-icon="check"></i> Nhận hàng mới trả tiền</li>
+              </ul>
+            </div>
+            <div class="slide-media"><img src="img/ngai-thu.webp" alt="Túi ngâm chân thảo dược Ngải Thư bên ngải cứu, gừng và sả" width="1000" height="750" fetchpriority="high"><span class="hero-badge">5 sản phẩm<br>từ 1 cây ngải</span></div>
+          </div>
+        </article>
+        <article class="slide" aria-roledescription="slide" aria-label="2 / 4">
+          <div class="container slide-inner">
+            <div class="slide-text">
+              <p class="eyebrow"><i data-icon="utensils"></i> Ngải Vị · Bánh dày ngải cứu</p>
+              <h2 class="h1">Dẻo thơm vị ngải<br>trong từng chiếc bánh</h2>
+              <p class="lead">Gạo nếp đồ chín, giã cùng ngải cứu tươi hái tại vườn, gói lá chuối. Làm theo đơn, giữ trọn vị quê.</p>
+              <div class="hero-actions">
+                <button class="btn" data-buy="ngai-vi"><i data-icon="shopping-cart"></i> Đặt Ngải Vị · 30.000đ</button>
+                <button class="btn btn-ghost" data-detail="ngai-vi"><i data-icon="eye"></i> Xem chi tiết</button>
+              </div>
+            </div>
+            <div class="slide-media"><img src="img/ngai-vi-banh-cat.webp" alt="Bánh dày ngải cứu Ngải Vị" width="675" height="900" loading="lazy"></div>
+          </div>
+        </article>
+        <article class="slide" aria-roledescription="slide" aria-label="3 / 4">
+          <div class="container slide-inner">
+            <div class="slide-text">
+              <p class="eyebrow"><i data-icon="cookie"></i> Ngải Quy · Bánh quy ngải cứu</p>
+              <h2 class="h1">Bánh quy xanh<br>giòn tan, thơm nhẹ</h2>
+              <p class="lead">Màu xanh tự nhiên từ lá ngải, không phẩm màu. Món ăn vặt lành mạnh cho cả nhà.</p>
+              <div class="hero-actions">
+                <button class="btn" data-buy="ngai-quy"><i data-icon="shopping-cart"></i> Đặt Ngải Quy · 35.000đ</button>
+                <button class="btn btn-ghost" data-detail="ngai-quy"><i data-icon="eye"></i> Xem chi tiết</button>
+              </div>
+            </div>
+            <div class="slide-media"><img src="img/ngai-quy-khay-banh.webp" alt="Khay bánh quy Ngải Quy" width="642" height="476" loading="lazy"></div>
+          </div>
+        </article>
+        <article class="slide" aria-roledescription="slide" aria-label="4 / 4">
+          <div class="container slide-inner">
+            <div class="slide-text">
+              <p class="eyebrow"><i data-icon="gift"></i> Combo quà tặng</p>
+              <h2 class="h1">Giấc ngủ xanh<br>cho ông bà, bố mẹ</h2>
+              <p class="lead">Gối Ngải An và hộp túi ngâm chân Ngải Thư. Chỉ <strong>150.000đ</strong>, tiết kiệm 20.000đ.</p>
+              <div class="hero-actions">
+                <button class="btn btn-gold" data-buy="combo"><i data-icon="gift"></i> Chọn combo</button>
+              </div>
+            </div>
+            <div class="slide-media"><img src="img/ngai-an-minh-hoa.svg" alt="Gối thảo dược Ngải An" width="600" height="450" loading="lazy"></div>
+          </div>
+        </article>
+      </div>
+      <button class="slider-arrow prev" aria-label="Slide trước"><i data-icon="chevron-left"></i></button>
+      <button class="slider-arrow next" aria-label="Slide sau"><i data-icon="chevron-right"></i></button>
+      <div class="slider-controls">
+        <div class="slider-dots" role="tablist" aria-label="Chọn slide"></div>
+        <button class="slider-pause" id="slider-pause" aria-label="Tạm dừng slide"><i data-icon="pause" class="i-pause"></i><i data-icon="play" class="i-play"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CON SỐ -->
+  <section class="stats" aria-label="Ngải xanh qua những con số">
+    <div class="container stats-grid">
+      <div class="stat reveal"><i data-icon="sprout"></i><strong>5</strong><span>sản phẩm từ ngải cứu</span></div>
+      <div class="stat reveal"><i data-icon="flower-2"></i><strong>4</strong><span>loại thảo mộc quê nhà</span></div>
+      <div class="stat reveal"><i data-icon="hand-heart"></i><strong>100%</strong><span>học sinh tự tay làm</span></div>
+      <div class="stat reveal"><i data-icon="recycle"></i><strong>Không</strong><span>phẩm màu, chất tạo hương</span></div>
+    </div>
+  </section>
+
+  <!-- SẢN PHẨM -->
+  <section id="san-pham" class="section products">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow"><i data-icon="leaf"></i> Một cây, nhiều công dụng</p>
+        <h2>5 sản phẩm từ cây ngải cứu</h2>
+        <p>Bấm vào sản phẩm để xem thành phần, cách dùng và cách bảo quản.</p>
+      </div>
+
+      <div class="filter" role="group" aria-label="Lọc sản phẩm">
+        <button class="chip active" data-filter="all" aria-pressed="true"><i data-icon="sparkles"></i> Tất cả</button>
+        <button class="chip" data-filter="an" aria-pressed="false"><i data-icon="utensils"></i> Để ăn</button>
+        <button class="chip" data-filter="cham-soc" aria-pressed="false"><i data-icon="droplets"></i> Chăm sóc</button>
+        <button class="chip" data-filter="thu-gian" aria-pressed="false"><i data-icon="moon"></i> Thư giãn</button>
+      </div>
+
+      <div class="product-grid" id="product-grid"><!-- tạo từ script.js --></div>
+    </div>
+  </section>
+
+  <!-- CAM KẾT -->
+  <section class="promises" aria-label="Cam kết của Ngải xanh">
+    <div class="container promise-grid">
+      <div class="promise reveal"><i data-icon="leaf"></i><div><h3>Nguyên liệu tự nhiên</h3><p>Ngải cứu, gừng, sả, tía tô từ vườn nhà.</p></div></div>
+      <div class="promise reveal"><i data-icon="shield-check"></i><div><h3>Sạch sẽ, an toàn</h3><p>Rửa kỹ, làm trong bếp sạch, đeo găng tay.</p></div></div>
+      <div class="promise reveal"><i data-icon="truck"></i><div><h3>Giao tận nơi</h3><p>Trong xã Kha Sơn hoặc nhận tại trường.</p></div></div>
+      <div class="promise reveal"><i data-icon="wallet"></i><div><h3>Nhận hàng mới trả tiền</h3><p>Kiểm tra sản phẩm rồi mới thanh toán.</p></div></div>
+    </div>
+  </section>
+
+  <!-- CẢM NHẬN (nội dung minh hoạ, sửa trong script.js) -->
+  <section id="cam-nhan" class="section reviews">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow"><i data-icon="message-circle"></i> Cảm nhận</p>
+        <h2>Khách hàng nói gì về Ngải xanh</h2>
+        <p class="demo-note" data-demo hidden><i data-icon="clock"></i> Nội dung minh hoạ, đang cập nhật nhận xét thật</p>
+      </div>
+      <div class="review-track" id="review-track"><!-- tạo từ script.js --></div>
+    </div>
+  </section>
+  <div class="leaf-divider" aria-hidden="true"></div>
+
+  <!-- CÂU CHUYỆN -->
+  <section id="cau-chuyen" class="section story">
+    <div class="container story-inner">
+      <div class="reveal reveal-left">
+        <p class="eyebrow"><i data-icon="book-open-check"></i> Câu chuyện của chúng em</p>
+        <h2>Một khóm ngải sau vườn, năm sản phẩm xanh</h2>
+        <blockquote>
+          <i data-icon="quote" class="quote-mark"></i>
+          Ở xã Kha Sơn, nhà nào cũng có một khóm ngải cứu sau vườn. Bà hay hái ngải nấu canh, đắp chân, nấu nước xông mỗi khi trời trở gió. Chúng em lớn lên cùng mùi ngải ấy. Một ngày, chúng em tự hỏi: vì sao cây quen thuộc này chỉ được dùng trong bếp nhà mình? Từ câu hỏi đó, nhóm <strong>Ngải xanh Kha Sơn</strong> ra đời.
+        </blockquote>
+      </div>
+      <ol class="steps reveal reveal-right">
+        <li><span class="step-icon"><i data-icon="sprout"></i></span><div><h3>Vườn nhà</h3><p>Ngải cứu trồng ở vườn nhà Kha Sơn, hái tươi mỗi mẻ.</p></div></li>
+        <li><span class="step-icon"><i data-icon="hand-heart"></i></span><div><h3>Bàn tay học sinh</h3><p>Chúng em tự sơ chế, tự làm từng mẻ bánh, từng túi thảo dược.</p></div></li>
+        <li><span class="step-icon"><i data-icon="package-check"></i></span><div><h3>Sản phẩm xanh</h3><p>Nguyên liệu tự nhiên, đóng gói gọn gàng, thân thiện.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- QUY TRÌNH -->
+  <section id="quy-trinh" class="section process">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow"><i data-icon="hand-heart"></i> Tận tay làm ra</p>
+        <h2>Một mẻ bánh Ngải Vị ra đời thế nào?</h2>
+      </div>
+      <ol class="process-grid">
+        <li class="reveal reveal-zoom"><img src="img/ngai-vi-luoc-ngai.webp" alt="Luộc ngải cứu tươi" width="1200" height="900" loading="lazy"><h3>1. Hái và luộc ngải</h3><p>Ngải tươi hái ở vườn, rửa sạch, luộc để bớt đắng.</p></li>
+        <li class="reveal reveal-zoom"><img src="img/ngai-vi-do-xoi.webp" alt="Đồ xôi nếp" width="675" height="900" loading="lazy"><h3>2. Đồ xôi nếp</h3><p>Gạo nếp ngâm kỹ rồi đồ chín thành xôi dẻo.</p></li>
+        <li class="reveal reveal-zoom"><img src="img/ngai-vi-nhom-lam-banh.webp" alt="Nhóm học sinh cùng làm bánh" width="501" height="340" loading="lazy"><h3>3. Cùng nhau nặn bánh</h3><p>Giã xôi với ngải, cho nhân, nặn từng chiếc.</p></li>
+        <li class="reveal reveal-zoom"><img src="img/ngai-vi-banh.webp" alt="Bánh dày ngải cứu trên lá chuối" width="800" height="800" loading="lazy"><h3>4. Gói lá chuối</h3><p>Bánh xếp trên lá chuối rồi đóng hộp.</p></li>
+      </ol>
+      <div class="gallery reveal reveal-zoom">
+        <img src="img/ngai-quy-ban-banh.webp" alt="Học sinh bắt bánh quy ngải cứu" width="607" height="455" loading="lazy">
+        <img src="img/ngai-quy-khay-banh.webp" alt="Khay bánh quy Ngải Quy trước khi nướng" width="642" height="476" loading="lazy">
+        <img src="img/ngai-quy-nuong-banh.webp" alt="Nướng bánh quy Ngải Quy" width="474" height="289" loading="lazy">
+      </div>
+    </div>
+  </section>
+  <div class="leaf-divider flip" aria-hidden="true"></div>
+
+  <!-- ĐỘI NGŨ (nội dung minh hoạ, sửa trong script.js) -->
+  <section id="doi-ngu" class="section team">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow"><i data-icon="users"></i> Đội ngũ</p>
+        <h2>Những bạn nhỏ đứng sau Ngải xanh</h2>
+        <p data-text="teamIntro"></p>
+        <p class="demo-note" data-demo hidden><i data-icon="clock"></i> Nội dung minh hoạ, đang cập nhật thông tin nhóm</p>
+      </div>
+      <div class="team-layout">
+        <figure class="team-photo reveal reveal-left">
+          <img src="img/ngai-vi-nhom-lam-banh.webp" alt="Nhóm Ngải xanh Kha Sơn cùng làm bánh" width="501" height="340" loading="lazy">
+          <figcaption><i data-icon="graduation-cap"></i> <span data-text="teacherLine"></span></figcaption>
+        </figure>
+        <ul class="team-grid" id="team-grid"><!-- tạo từ script.js --></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- HỎI ĐÁP -->
+  <section id="hoi-dap" class="section faq">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow"><i data-icon="circle-help"></i> Hỏi đáp</p>
+        <h2>Câu hỏi thường gặp</h2>
+      </div>
+      <div class="faq-list">
+        <details class="reveal">
+          <summary>Bánh Ngải Vị để được bao lâu?</summary>
+          <p>Bánh làm từ gạo nếp, không chất bảo quản, nên dùng trong 2 ngày. Để nơi thoáng mát; nếu bánh cứng lại, hấp hoặc quay lò vi sóng vài giây là mềm.</p>
+        </details>
+        <details class="reveal">
+          <summary>Ai không nên dùng sản phẩm ngải cứu?</summary>
+          <p>Phụ nữ có thai hoặc đang cho con bú, người đang điều trị bệnh nên hỏi ý kiến bác sĩ trước khi dùng. Sản phẩm của chúng em hỗ trợ thư giãn, không thay thế thuốc.</p>
+        </details>
+        <details class="reveal">
+          <summary>Nước súc miệng Ngải Thanh có nuốt được không?</summary>
+          <p>Không. Ngải Thanh chỉ dùng để súc miệng rồi nhổ ra. Trẻ nhỏ dùng cần có người lớn hướng dẫn.</p>
+        </details>
+        <details class="reveal">
+          <summary>Một túi Ngải Thư dùng mấy lần?</summary>
+          <p>Mỗi túi dùng cho một lần ngâm: thả vào 2 đến 3 lít nước nóng, chờ nước ấm vừa rồi ngâm chân 15 đến 20 phút.</p>
+        </details>
+        <details class="reveal">
+          <summary>Làm sao để biết đơn của tôi đã được nhận?</summary>
+          <p>Sau khi gửi đơn, chúng em sẽ gọi hoặc nhắn Zalo theo số điện thoại bạn để lại để xác nhận và hẹn giờ giao.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+  <div class="leaf-divider" aria-hidden="true"></div>
+
+  <!-- ĐẶT HÀNG -->
+  <section id="dat-hang" class="section order">
+    <div class="container order-inner">
+      <div class="order-info reveal reveal-left">
+        <p class="eyebrow"><i data-icon="shopping-bag"></i> Đặt hàng</p>
+        <h2>Chọn sản phẩm, chúng em sẽ gọi lại xác nhận</h2>
+        <p>Điền thông tin và số lượng. Đơn sẽ được gửi thẳng tới email của cửa hàng; chúng em sẽ liên hệ qua số điện thoại hoặc Zalo để xác nhận và hẹn giao.</p>
+        <ul class="order-notes">
+          <li><i data-icon="truck"></i> Giao trong khu vực Kha Sơn, Phú Bình hoặc nhận tại trường.</li>
+          <li><i data-icon="wallet"></i> Thanh toán khi nhận hàng.</li>
+          <li><i data-icon="calendar-clock"></i> Bánh Ngải Vị làm theo đơn, nên đặt trước 1 ngày.</li>
+        </ul>
+        <p>Cần hỏi nhanh? <a href="#" data-link="zalo" target="_blank" rel="noopener">Nhắn Zalo cho chúng em</a>.</p>
+      </div>
+
+      <div class="order-box reveal reveal-right">
+        <form id="order-form" class="order-form" novalidate>
+          <fieldset>
+            <legend><i data-icon="shopping-cart"></i> Sản phẩm</legend>
+            <div id="order-items" class="order-items"></div>
+            <p class="field-error" id="err-items"></p>
+          </fieldset>
+
+          <fieldset>
+            <legend><i data-icon="map-pin"></i> Thông tin người nhận</legend>
+            <p class="req-note">Mục có dấu <span class="req">*</span> là bắt buộc.</p>
+            <label for="f-ten">Họ và tên <span class="req" aria-hidden="true">*</span></label>
+            <input type="text" id="f-ten" name="ho_ten" autocomplete="name" required aria-describedby="err-ho_ten">
+            <p class="field-error" id="err-ho_ten"></p>
+            <label for="f-sdt">Số điện thoại <span class="req" aria-hidden="true">*</span></label>
+            <input type="tel" id="f-sdt" name="so_dien_thoai" autocomplete="tel" inputmode="tel" placeholder="VD: 0912 345 678" required aria-describedby="err-so_dien_thoai">
+            <p class="field-error" id="err-so_dien_thoai"></p>
+            <label for="f-dc">Địa chỉ nhận hàng <span class="req" aria-hidden="true">*</span></label>
+            <input type="text" id="f-dc" name="dia_chi" autocomplete="street-address" required aria-describedby="err-dia_chi">
+            <p class="field-error" id="err-dia_chi"></p>
+            <label for="f-gc">Ghi chú</label>
+            <textarea id="f-gc" name="ghi_chu" rows="3" placeholder="Thời gian nhận, lời nhắn..."></textarea>
+            <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          </fieldset>
+
+          <div class="submit-bar">
+            <p class="total">Tạm tính <strong id="order-total">0đ</strong></p>
+            <button type="submit" class="btn" id="order-submit"><i data-icon="send"></i> Gửi đơn hàng</button>
+          </div>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="order-done" id="order-done" hidden>
+          <div class="done-icon" aria-hidden="true"><i data-icon="check"></i></div>
+          <h3>Cảm ơn bạn đã đặt hàng!</h3>
+          <p>Đơn đã được gửi. Chúng em sẽ gọi lại sớm để xác nhận.</p>
+          <pre class="order-summary" id="order-summary"></pre>
+          <p class="small">Muốn chắc chắn hơn? Sao chép đơn rồi gửi qua Zalo cho chúng em.</p>
+          <div class="done-actions">
+            <button class="btn" id="copy-zalo"><i data-icon="copy"></i> Sao chép đơn và mở Zalo</button>
+            <button class="btn btn-ghost" id="new-order">Đặt đơn khác</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="lien-he">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#top" class="brand brand-light">
+        <img src="img/ngai-xanh-bieu-tuong.svg" alt="" width="52" height="52">
+        <span class="brand-text"><span class="brand-name">Ngải xanh</span><span class="brand-sub">KHA SƠN</span></span>
+      </a>
+      <p class="footer-slogan">Từ vườn nhà đến sản phẩm xanh</p>
+      <p>Dự án khởi nghiệp của nhóm học sinh <span data-text="school"></span>, biến cây ngải cứu quê nhà thành 5 sản phẩm xanh.</p>
+      <div class="socials">
+        <a href="#" data-link="facebook" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v8h4v-8h3l.5-4h-3.5V8.8c0-.5.3-.8.5-.8z"/></svg></a>
+        <a href="#" data-link="zalo" target="_blank" rel="noopener" aria-label="Zalo" class="zalo-text">Zalo</a>
+        <a href="#" data-link="tel" aria-label="Gọi điện"><i data-icon="phone"></i></a>
+        <a href="#" data-link="mail" aria-label="Gửi email"><i data-icon="mail"></i></a>
+      </div>
+    </div>
+    <div>
+      <h3>Sản phẩm</h3>
+      <ul class="footer-links" id="footer-products"></ul>
+    </div>
+    <div>
+      <h3>Khám phá</h3>
+      <ul class="footer-links">
+        <li><a href="#cam-nhan">Cảm nhận</a></li>
+        <li><a href="#cau-chuyen">Câu chuyện</a></li>
+        <li><a href="#quy-trinh">Quy trình làm</a></li>
+        <li><a href="#doi-ngu">Đội ngũ</a></li>
+        <li><a href="#hoi-dap">Hỏi đáp</a></li>
+        <li><a href="#dat-hang">Đặt hàng</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Liên hệ</h3>
+      <ul class="footer-contact">
+        <li><i data-icon="map-pin"></i><span>Xã Kha Sơn, huyện Phú Bình, tỉnh Thái Nguyên</span></li>
+        <li><i data-icon="phone"></i><span data-text="phoneDisplay"></span></li>
+        <li><i data-icon="mail"></i><span data-text="emailDisplay"></span></li>
+        <li><i data-icon="clock"></i><span data-text="hours"></span></li>
+        <li><i data-icon="school"></i><span data-text="contest"></span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>© <span id="year"></span> Ngải xanh Kha Sơn. Sản phẩm thảo dược hỗ trợ thư giãn, không thay thế thuốc chữa bệnh.</p>
+      <a href="#top" class="to-top"><i data-icon="arrow-up"></i> Lên đầu trang</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Thanh giỏ hàng nổi -->
+<div class="cart-bar" id="cart-bar" hidden>
+  <div class="container cart-bar-inner">
+    <span><i data-icon="shopping-cart"></i> <strong id="cart-count">0 món</strong> · <span id="cart-total">0đ</span></span>
+    <a href="#dat-hang" class="btn btn-small btn-gold">Đặt hàng</a>
+  </div>
+</div>
+
+<!-- Cửa sổ chi tiết sản phẩm -->
+<dialog class="product-dialog" id="product-dialog" aria-labelledby="dlg-title">
+  <button class="dlg-close" id="dlg-close" aria-label="Đóng"><i data-icon="x"></i></button>
+  <div class="dlg-grid">
+    <div class="dlg-gallery">
+      <div class="dlg-media" id="dlg-media">
+        <img id="dlg-img" src="" alt="">
+        <span class="illus-tag">Ảnh minh hoạ</span>
+      </div>
+      <div class="dlg-thumbs" id="dlg-thumbs" hidden></div>
+    </div>
+    <div class="dlg-body" id="dlg-body">
+      <div class="dlg-tags"><span class="dlg-tag" id="dlg-group"></span><span class="product-type" id="dlg-type"></span></div>
+      <h3 id="dlg-title"></h3>
+      <p class="dlg-price" id="dlg-price"></p>
+      <p class="dlg-desc" id="dlg-desc"></p>
+      <ul class="dlg-info" id="dlg-info"></ul>
+      <p class="dlg-safety"><i data-icon="shield-check"></i><span id="dlg-safety"></span></p>
+      <div class="dlg-foot">
+        <div class="qty dlg-qty">
+          <button type="button" data-dstep="-1" aria-label="Bớt 1">−</button>
+          <input type="number" id="dlg-qty" min="1" max="99" value="1" inputmode="numeric" aria-label="Số lượng">
+          <button type="button" data-dstep="1" aria-label="Thêm 1">+</button>
+        </div>
+        <button class="btn" id="dlg-buy"><i data-icon="shopping-cart"></i> Thêm<span class="dlg-buy-long"> vào đơn</span> · <span id="dlg-sum"></span></button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<!-- Nút liên hệ nổi: bấm để mở Zalo / Gọi điện -->
+<div class="float-actions" id="contact-fab">
+  <div class="fab-menu" id="fab-menu" hidden>
+    <a href="#" class="fab-item fab-zalo" data-link="zalo" target="_blank" rel="noopener"><span class="fab-dot">Zalo</span> Nhắn Zalo</a>
+    <a href="#" class="fab-item fab-phone" data-link="tel"><span class="fab-dot"><i data-icon="phone"></i></span> Gọi điện</a>
+  </div>
+  <button class="fab-main" id="fab-main" aria-expanded="false" aria-controls="fab-menu" aria-label="Liên hệ Ngải xanh">
+    <i data-icon="phone-call" class="i-open"></i><i data-icon="x" class="i-close"></i>
+  </button>
+</div>
+
+<script src="vendor/icons.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

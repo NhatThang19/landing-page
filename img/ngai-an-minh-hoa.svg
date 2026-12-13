@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450"><rect width="600" height="450" fill="#F3EBD8"/><circle cx="300" cy="215" r="170" fill="#F6F1E4"/>
+<path d="M130 160 Q120 120 170 125 Q300 100 430 125 Q480 120 470 160 Q490 220 470 280 Q480 320 430 315 Q300 340 170 315 Q120 320 130 280 Q110 220 130 160Z" fill="#dfe9d3" stroke="#4F7942" stroke-width="5"/>
+<path d="M170 150 Q300 135 430 150" fill="none" stroke="#4F7942" stroke-width="2" stroke-dasharray="6 6"/><path d="M170 290 Q300 305 430 290" fill="none" stroke="#4F7942" stroke-width="2" stroke-dasharray="6 6"/>
+<g transform="translate(300 250)" fill="#4F7942"><path d="M0 0 C12 -10 12 -40 0 -60 C-12 -40 -12 -10 0 0Z"/><path d="M0 -10 C20 -20 35 -20 45 -12 C35 0 15 0 0 -10Z"/><path d="M0 -10 C-20 -20 -35 -20 -45 -12 C-35 0 -15 0 0 -10Z"/></g>
+<text x="300" y="215" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="700" fill="#4F7942">Ngải An</text>
+<text x="300" y="420" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#4A3B2A" opacity=".7">Ảnh minh hoạ – sẽ thay bằng ảnh thật</text></svg>
