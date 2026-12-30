@@ -589,3 +589,79 @@ body.has-cart .float-actions { bottom: 84px; }
 
 /* Mờ dần phía trên thanh mua hàng, báo còn nội dung để cuộn */
 .dlg-foot::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 32px; background: linear-gradient(rgba(255, 253, 248, 0), var(--white)); pointer-events: none; }
+
+
+/* ===== Bổ sung v5: Câu chuyện vườn nhà, Bảo chứng khoa học, Tab Quy trình & Biểu đồ Công thức ===== */
+.story-inner { align-items: start; }
+.story-photos { margin: 24px 0 0; }
+.story-photo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.story-photo-grid img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow); }
+.story-photos figcaption { margin-top: 10px; font-size: .9rem; font-weight: 500; color: var(--green-dark); display: flex; align-items: center; gap: 6px; }
+.story-side { display: grid; gap: 20px; }
+
+/* Thẻ Bảo chứng khoa học */
+.mentor-card { display: grid; grid-template-columns: 150px 1fr; gap: 18px; align-items: center; background: var(--white); border: 1.5px solid rgba(217, 164, 65, .55); border-left: 5px solid var(--gold); border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow); }
+.mentor-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; }
+.mentor-badge { display: inline-flex; align-items: center; gap: 6px; font-size: .74rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; white-space: nowrap; color: var(--gold-text); background: #FFF4D6; padding: 4px 11px; border-radius: 999px; margin: 0 0 6px; }
+.mentor-card h3 { margin: 0 0 2px; font-size: 1.15rem; }
+.mentor-role { margin: 0 0 6px; font-size: .86rem; font-weight: 600; color: var(--green-dark); }
+.mentor-desc { margin: 0; font-size: .9rem; line-height: 1.5; }
+
+/* Tab Quy trình & Biểu đồ Tỷ lệ Công thức */
+.process-tabs { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 28px; }
+.process-tab { display: inline-flex; align-items: center; gap: 8px; background: var(--cream); color: var(--brown); border: 1.5px solid rgba(79, 121, 66, .35); border-radius: 999px; padding: 10px 20px; font: 600 .95rem var(--sans); cursor: pointer; transition: background .2s, color .2s, border-color .2s, transform .15s, box-shadow .2s; white-space: nowrap; }
+.process-tab:hover { background: var(--green-soft); border-color: var(--green); color: var(--green-dark); }
+.process-tab.active, .process-tab[aria-selected="true"] { background: var(--green); border-color: var(--green); color: #fff; box-shadow: 0 6px 16px rgba(79, 121, 66, .25); }
+.process-panel-inner { animation: panel-in .3s ease; }
+@keyframes panel-in { from { opacity: 0; transform: translateY(10px); } }
+
+.formula-box { background: var(--cream); border-radius: 20px; padding: 20px 24px; margin-bottom: 28px; border: 1px solid rgba(79, 121, 66, .16); }
+.formula-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 16px; margin-bottom: 14px; }
+.formula-head strong { display: inline-flex; align-items: center; gap: 8px; color: var(--green-dark); font-size: 1.05rem; }
+.formula-head strong .icon { color: var(--gold-text); }
+.formula-head p { margin: 0; font-size: .9rem; color: rgba(74, 59, 42, .85); }
+.formula-bar { display: flex; height: 14px; border-radius: 999px; overflow: hidden; gap: 3px; background: rgba(74, 59, 42, .08); padding: 2px; }
+.formula-seg { width: var(--w); background: var(--c); border-radius: 999px; transition: width .45s cubic-bezier(.2, .7, .2, 1); }
+.formula-legend { list-style: none; padding: 0; margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.formula-legend li { display: inline-flex; align-items: center; gap: 7px; font-size: .9rem; background: var(--white); padding: 5px 12px; border-radius: 999px; box-shadow: 0 1px 4px rgba(74, 59, 42, .06); }
+.formula-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--c); flex: none; }
+.formula-legend strong { color: var(--green-dark); font-weight: 600; }
+.formula-legend span { color: rgba(74, 59, 42, .8); font-size: .86rem; }
+
+.process-grid[data-cols="3"] { grid-template-columns: repeat(3, 1fr); }
+.process-grid img { aspect-ratio: 4 / 3; box-shadow: 0 4px 14px rgba(74, 59, 42, .08); }
+.process-cta { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; background: var(--green-soft); border-radius: 18px; padding: 16px 22px; }
+.process-cta p { margin: 0; font-size: .98rem; color: var(--brown); }
+.process-cta p strong { color: var(--green-dark); font-family: var(--serif); font-size: 1.15rem; }
+.process-cta p span { font-weight: 700; color: var(--green-dark); }
+.process-cta-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+/* Biểu đồ công thức gọn bên trong Hộp chi tiết sản phẩm */
+.dlg-formula { margin: 0 0 16px; }
+.dlg-formula[hidden] { display: none; }
+.formula-box.is-compact { padding: 14px 16px; margin-bottom: 0; border-radius: 16px; }
+.formula-box.is-compact .formula-head { margin-bottom: 10px; }
+.formula-box.is-compact .formula-head strong { font-size: .92rem; }
+.formula-box.is-compact .formula-head p { font-size: .83rem; line-height: 1.45; }
+.formula-box.is-compact .formula-bar { height: 11px; }
+.formula-box.is-compact .formula-legend { margin-top: 10px; gap: 6px 8px; }
+.formula-box.is-compact .formula-legend li { font-size: .82rem; padding: 3px 9px; }
+
+/* Chú thích Đội ngũ (GVHD + Cố vấn khoa học) */
+.team-photo figcaption { flex-direction: column; align-items: flex-start; gap: 6px; font-size: .92rem; line-height: 1.45; }
+.team-photo figcaption > span { display: flex; align-items: flex-start; gap: 8px; }
+.team-photo figcaption .icon { margin-top: 3px; color: var(--gold-text); }
+
+@media (max-width: 900px) {
+  .process-grid[data-cols="3"] { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 680px) {
+  .mentor-card { grid-template-columns: 1fr; }
+  .story-photo-grid { grid-template-columns: 1fr; }
+  .process-tabs { justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; -webkit-overflow-scrolling: touch; }
+  .process-grid, .process-grid[data-cols="3"] { grid-template-columns: 1fr; }
+  .formula-box { padding: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .process-panel-inner { animation: none; }
+}
